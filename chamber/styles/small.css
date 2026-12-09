@@ -112,6 +112,33 @@ main {
   padding: 20px;
 }
 
+main button {
+  padding: 10px 15px;
+  background-color: var(--secondary);
+  color: var(--accent2);
+  border-radius: 12px;
+  border: solid 1px var(--accent2);
+  cursor: pointer;
+  font-weight: bold;
+  border: none;
+  box-shadow: 1px 1px 5px var(--accent1);
+  font-family: "Horizon";
+}
+main button:hover {
+  padding: 10px 15px;
+  background-color: var(--sunset);
+  border-radius: 12px;
+  letter-spacing: 0.6px;
+}
+a {
+  text-decoration: none;
+  letter-spacing: 0.6px;
+}
+#moreInfoLink {
+  color: var(--accent2);
+  font-family: "Source Sans 3";
+}
+
 .section-title {
   text-align: center;
   margin: 15px 0 25px 0;
@@ -234,6 +261,233 @@ main {
   font-weight: 600;
 }
 
+#totalVisitorsContainer {
+  display: none;
+  position: fixed;
+  width: 20%;
+  left: 40%;
+  bottom: 50%;
+  z-index: 2;
+  padding: 20px 15px;
+  background-color: var(--secondary);
+  color: var(--accent2);
+  border-radius: 12px;
+  border: solid 1px var(--accent2);
+  font-weight: bold;
+  border: none;
+  box-shadow: 1px 1px 15px var(--accent2);
+  overflow: hidden;
+  text-align: center;
+}
+#totalVisitorsContainer.active ~ #viewsButton {
+  display: block;
+}
+
+.grid-container {
+  background: rgba(0, 129, 201, 0.2);
+  grid-column-gap: 4px;
+  grid-row-gap: 4px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 20px;
+}
+.grid-container > div {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  background: rgba(0, 129, 201, 0.3);
+  white-space: normal;
+  word-wrap: break-word;
+}
+
+.gridAreatitle {
+  max-width: 100%;
+  margin-bottom: 10px;
+  padding: 20px 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: bold;
+  font-size: 18px;
+  text-shadow: 0 0 20px #e6e4e4;
+  -webkit-text-fill-color: var(--accent2);
+  width: 100%;
+}
+#main-discover .gridAreatitle h2 {
+  max-width: 100%;
+  margin-top: -180px;
+  padding: 20px 10px;
+  font-size: 26px;
+}
+#main-discover .gridAreatitle p {
+  max-width: 100%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  line-height: 1.5;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 4; /* Max lines until replace the rest to ... */
+}
+#main-discover .gridAreaContent button {
+  margin-left: 0px;
+}
+
+#chart-stadistics {
+  font-size: 26px;
+  width: 95%;
+  border-radius: 12px;
+  border: solid #00445a25;
+  box-shadow: 3px 3px 15px var(--secondary);
+}
+
+#chart-stadistics h2 {
+  margin-top: 0;
+  margin-bottom: 50px;
+}
+#chart-container {
+  margin: 0 auto;
+  margin-top: 50px;
+  list-style: none;
+}
+#guildBtn.active + #chart-container #myChart2 {
+  display: none;
+  max-width: 100%;
+}
+
+.chart {
+  margin: 0;
+  font-size: 18px;
+  box-shadow: 1px 1px 5px var(--accent1);
+  border: none;
+  -webkit-text-stroke: #dbdbdb;
+  -webkit-text-fill-color: var(--sunset);
+}
+
+.chart:nth-child(1) {
+  margin-bottom: 7px;
+}
+
+.chart:hover {
+  background-color: #ce7420;
+  color: var(--accent1);
+  border: none;
+}
+button.active {
+  background-color: #ce7420;
+  -webkit-text-stroke: #dbdbdb;
+  -webkit-text-fill-color: var(--sunset);
+  border: none;
+  letter-spacing: 0.6px;
+}
+
+canvas {
+  max-width: 100%;
+  width: 600px;
+  height: auto;
+  margin: 0 auto;
+  max-height: 500px;
+}
+.gridAreatitle h4 {
+  margin-top: 10px;
+  -webkit-text-fill-color: var(--accent2);
+}
+.gridAreaContent {
+  padding: 0 10px;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-weight: bold;
+  font-size: 17px;
+  text-shadow: 0 0 20px var(--accent2);
+  -webkit-text-fill-color: var(--accent2);
+}
+.gridAreaContent p {
+  margin-bottom: 10px;
+}
+.gridAreaContent a {
+  margin-top: 10px;
+  font-size: 14px;
+  letter-spacing: 0px;
+  text-decoration: none;
+  transition: all 0.3s;
+  color: var(--accent1);
+}
+.gridAreaContent a:hover {
+  -webkit-text-fill-color: var(--accent1);
+  letter-spacing: 0.6px;
+}
+.gridAreaContent button:hover a {
+  margin-top: 10px;
+  letter-spacing: 0.8px;
+  text-decoration: none;
+  text-shadow: 0 0 20px #e6e4e4;
+  -webkit-text-fill-color: #ffffff;
+}
+#hero,
+.discoverPicture {
+  position: relative;
+  background: linear-gradient(to bottom, #70e1f5, #ffd194);
+  transition: all 0.5s ease-in-out;
+}
+.discoverPicture:hover img {
+  opacity: 0.1;
+  transition: all 0.5s ease-in-out;
+}
+
+.discoverPicture:hover .gridAreatitle {
+  opacity: 1;
+}
+.discoverPicture:hover img {
+  opacity: 0.1;
+}
+
+.discoverPicture:hover img:hover {
+  opacity: 0.1;
+}
+
+#hero-img {
+  margin-top: -110px;
+  min-height: 720px;
+}
+
+/* Image for week 6 */
+#hero img,
+.discoverPicture img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 85%;
+}
+/* Image for week 6 */
+
+#hero .gridAreatitle,
+.discoverPicture .gridAreatitle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-shadow: 0 0 15px var(--accent2);
+  -webkit-text-fill-color: var(--accent1);
+}
+
+#hero .gridAreaContent button,
+.discoverPicture .gridAreaContent button {
+  position: absolute;
+  top: 90%;
+  left: 75%;
+  transform: translate(-50%, -50%);
+  text-transform: capitalize;
+  white-space: nowrap;
+  padding: 10px 20px;
+  -webkit-text-fill-color: #ffffff;
+}
 footer {
   background-color: var(--primary);
   color: var(--bg-light);
