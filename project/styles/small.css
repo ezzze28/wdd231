@@ -251,7 +251,7 @@ p {
 }
 
 .hidden {
-  display: none !important;
+  display: none;
 }
 
 .selectable-songs-list {
